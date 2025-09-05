@@ -1,0 +1,500 @@
+NO,NAMA BALITA,JENIS KELAMIN,UMUR BULAN/TAHUN,Berat,Tinggi
+1,Adhe Fitri,P,24,5.8,65.0
+2,Andi Hariati,P,24,5.5,59.0
+3,Anwar Amir,L,28,6.7,71.5
+4,Asmar,L,30,8.1,72.5
+5,Eka Andriyani,P,28,6.9,73.0
+6,Evi Multazam,P,25,5.8,77.0
+7,Firdaus Zubair,L,23,4.7,52.5
+8,Ilham Wahyudi,L,28,6.8,54.0
+9,Irmayaeni,P,21,3.5,55.00000000000001
+10,Lieri Aprilyanti,P,27,5.8,53.0
+11,Lisa,P,28,7.1,62.0
+12,Mariani,P,32,9.4,61.0
+13,Marnawati,P,24,8.2,65.0
+14,Marni,P,22,5.0,68.0
+15,Mirna,P,23,6.0,67.0
+16,Mirsya Anggriana S,P,31,10.2,50.0
+17,Muhammad Rusdi,L,31,12.8,72.0
+18,Muhlis Mukmin,L,28,10.1,95.0
+19,Nisa Aqilah Sapsuha,P,24,9.4,75.0
+20,Novi Wirdayanti,P,22,10.0,88.0
+21,fadil,L,21,10.0,87.0
+22,elsa,P,23,12.0,98.0
+23,aan,L,32,5.8,54.0
+24,gammar,L,19,4.7,67.0
+25,haikal,L,23,5.7,77.0
+26,ambo,L,41,8.9,75.0
+27,aldy,L,23,9.0,78.0
+28,asse,L,32,10.0,56.00000000000001
+29,elmy,P,13,12.0,67.0
+30,nako,P,23,13.0,78.0
+31,rhudi,L,23,9.4,76.0
+32,dato,L,32,9.7,88.0
+33,shafa,P,32,9.8,78.0
+34,tino,L,22,9.9,81.0
+35,dandi,L,21,5.8,82.0
+36,putry,P,22,8.8,83.0
+37,shul,L,32,9.0,84.0
+38,ryan,L,32,10.0,85.0
+39,ryal,L,11,11.0,86.0
+40,andika,L,14,12.0,87.0
+41,fatur,L,23,13.0,88.0
+42,yaya,P,43,7.5,89.0
+43,akbar,L,23,6.5,77.0
+44,alip,L,27,5.4,76.0
+45,ardi,L,28,3.4,75.0
+46,fitra,P,37,7.9,82.0
+47,tika,P,34,8.0,81.0
+48,titin,P,45,9.0,80.0
+49,hamka,L,43,7.0,82.0
+50,rusdi,L,23,5.7,75.0
+51,cerly,P,27,6.8,76.0
+52,repA,P,34,7.8,73.0
+53,dika,L,35,7.9,84.0
+54,Asya,P,32,8.9,82.0
+55,dina,P,24,9.0,89.0
+56,fatir,L,43,9.7,77.0
+57,dara,P,35,14.0,73.0
+58,sera,P,34,13.0,75.0
+59,fatra,L,34,12.0,89.0
+60,fitri,P,23,11.0,91.0
+61,dandy,L,32,10.0,95.0
+62,fitria,P,36,5.4,75.0
+63,faki,L,45,5.5,77.0
+64,ekel,L,38,7.8,73.0
+65,dans,L,43,8.9,72.0
+66,maryam,P,43,9.8,67.0
+67,agus,L,44,8.8,75.0
+68,putri,P,23,6.9,94.0
+69,pia,P,45,9.0,88.0
+70,nawie,L,43,8.0,76.0
+71,anji,L,23,8.7,91.0
+72,afgan,L,19,7.8,69.0
+73,rosa,P,29,6.6,54.0
+74,dani,L,40,7.5,68.0
+75,basmalla,P,34,8.9,77.0
+76,sia,P,23,8.8,79.0
+77,juna,L,45,9.7,85.0
+78,kele,P,34,8.8,74.0
+79,inyong,L,23,9.5,76.0
+80,yaya,P,32,9.0,65.0
+81,sikki,L,34,12.0,67.0
+82,aji,L,33,10.0,78.0
+83,tutu,P,12,10.0,87.0
+84,tia,P,32,9.0,67.0
+85,anji,L,43,12.0,77.0
+86,rian pratama,L,43,11.0,79.0
+87,arsila,P,23,12.0,87.0
+88,janu ahmad,L,43,8.9,74.0
+89,jeni,P,32,9.5,88.0
+90,jas,L,34,5.8,76.0
+91,andi aswat,P,35,7.8,75.0
+92,dani,L,37,9.8,64.0
+93,fajar,L,45,9.0,67.0
+94,safitri,P,42,10.0,84.0
+95,safira,P,36,12.0,65.0
+96,bagas,L,37,10.0,65.0
+97,anjis,L,38,9.0,55.00000000000001
+98,nyai,P,26,9.6,53.0
+99,sakir,L,37,9.7,56.99999999999999
+100,dina,P,45,8.9,76.0
+101,bina,L,24,8.8,78.0
+102,anji,P,54,7.6,93.0
+103,juna,L,34,7.7,78.0
+104,anas,L,23,8.7,77.0
+105,aty,P,45,9.0,75.0
+106,ary,P,43,10.0,77.0
+107,rudi,L,4,13.0,67.0
+108,dika,P,45,12.0,57.99999999999999
+109,anis,L,47,10.0,53.0
+110,Nisa Aqilah Sapsuha,P,45,9.8,64.0
+111,ida,P,44,8.0,65.0
+112,ISA,L,43,7.9,78.0
+113,sabi,L,23,8.8,56.99999999999999
+114,anja,L,43,8.9,77.0
+115,una,P,24,9.8,56.99999999999999
+116,anida,P,45,7.8,76.0
+117,safitri,P,37,8.6,68.0
+118,gani,P,42,6.7,78.0
+119,gina,L,36,7.5,78.0
+120,fajri,L,35,6.6,87.0
+121,fia,P,35,9.8,97.0
+122,sua,P,43,7.9,75.0
+123,disa,L,23,8.0,68.0
+124,hina,P,36,9.0,76.0
+125,gevan,L,27,13.0,67.0
+126,nia,P,36,10.0,85.0
+127,sia,P,43,9.6,75.0
+128,maya,P,33,9.9,68.0
+129,mina,P,23,8.0,87.0
+130,Nisa Aqilah Sapsuha,P,32,7.6,87.0
+131,anji,L,25,4.9,88.0
+132,juan,L,37,5.9,67.0
+133,bia,P,38,8.9,87.0
+134,mia,L,36,9.8,66.0
+135,salsabillah,P,36,8.8,76.0
+136,kenzi,P,35,7.9,86.0
+137,sagina,P,39,9.4,86.0
+138,diana,P,42,5.7,67.0
+139,tia,P,22,6.7,55.00000000000001
+140,dika,L,43,10.0,91.0
+141,indra,L,34,12.0,76.0
+142,barta,L,23,11.0,78.0
+143,panji,L,45,13.0,66.0
+144,jessy,P,38,3.5,65.0
+145,gala,L,12,4.7,68.0
+146,gani,L,23,5.8,89.0
+147,nita,P,42,7.9,56.99999999999999
+148,fatma,P,33,8.9,78.0
+149,sija,P,27,9.0,56.00000000000001
+150,KAIRA,P,45,10.0,56.00000000000001
+151,ADI,L,32,11.0,68.0
+152,delon,L,23,12.0,77.0
+153,dela,P,34,4.7,87.0
+154,mita,P,34,7.8,76.0
+155,siska,P,23,9.8,75.0
+156,putra,L,45,8.6,65.0
+157,safa,P,34,9.0,65.0
+158,junaedi,L,23,10.0,68.0
+159,julaika,P,34,11.0,76.0
+160,nadira,P,37,13.0,89.0
+161,syakira,P,43,12.0,65.0
+162,aira,P,44,9.7,64.0
+163,kayla,P,36,9.8,56.00000000000001
+164,ardi,L,34,7.8,54.0
+165,Mita,P,32,8.8,65.0
+166,gita,P,43,9.6,76.0
+167,suci,P,4,8.9,78.0
+168,damai,P,23,9.6,56.00000000000001
+169,indah,P,33,6.7,67.0
+170,Rara,P,44,8.7,76.0
+171,nabil,L,32,9.8,67.0
+172,vera,P,32,12.0,56.00000000000001
+173,verina,P,23,13.0,78.0
+174,nadira,P,45,10.0,76.0
+175,fatih,L,31,9.8,56.00000000000001
+176,feril,L,32,7.8,77.0
+177,bagas,L,31,5.7,68.0
+178,kila,P,23,8.7,76.0
+179,akira,P,34,7.7,65.0
+180,Itasari,P,32,7.8,56.99999999999999
+181,bella,P,34,7.9,78.0
+182,DODO,L,37,9.5,75.0
+183,Sintia,P,43,9.0,66.0
+184,indra,L,24,10.0,76.0
+185,meta,p,44,1.0,76.0
+186,Nursanda,p,23,12.0,89.0
+187,zeni,P,34,9.5,75.0
+188,dahlia,P,43,9.3,75.0
+189,baim,L,35,6.8,49.0
+190,Raflin,L,33,4.8,66.0
+191,vian,L,23,7.3,61.0
+192,amanda,P,33,5.6,62.0
+193,dita,P,25,5.5,62.0
+194,danis,L,34,7.8,63.0
+195,haikal,L,35,9.8,63.0
+196,danss,L,36,6.6,64.0
+197,SARMAN,L,38,9.0,76.0
+198,mita,P,42,12.0,75.0
+199,Dinar,P,44,11.0,74.0
+200,fahmi,L,8,10.0,73.0
+201,ilmi,p,13,7.3,71.8
+202,siti humahaera,p,9,7.5,69.2
+203,firsan,L,23,7.5,67.5
+204,alifa nurhasila,p,8,8.2,62.3
+205,muh. Alfaisar,L,18,13.8,72.0
+206,muh. Al afia,L,23,15.7,99.0
+207,muh. Nuaimansya,L,16,14.9,102.0
+208,shamala afiaya,p,11,7.0,96.0
+209,adiba khira,p,23,6.2,67.2
+210,miswan,L,18,6.4,58.5
+211,barman,L,10,14.8,103.0
+212,aidan,L,10,12.5,89.0
+213,jafier,L,8,12.8,86.7
+214,reski,L,6,8.2,68.5
+215,marwan,L,21,15.5,104.0
+216,muh. Fatan zaki,L,23,14.5,95.5
+217,hasman,L,11,12.8,97.0
+218,isyam yakub,L,16,15.0,60.3
+219,nurcio,P,13,6.6,84.0
+220,siti rabiatun,P,14,10.5,8.27
+221,muh. Zakir,L,10,11.0,89.5
+222,muh. Al afiq,L,27,13.0,102.6
+223,muh. Mixel,L,18,15.0,77.0
+224,firsan,L,11,11.3,88.5
+225,abi putra,L,18,14.7,95.0
+226,kaila,P,17,14.5,69.0
+227,rafadan attala,L,6,9.0,94.5
+228,naomi saputri,P,15,12.4,79.5
+229,muh asfariski,L,12,11.2,85.5
+230,anawai,P,15,12.0,89.0
+231,shonum almahyra,P,20,8.3,85.7
+232,muh.fikri,L,12,9.7,60.5
+233,muh.raspin,L,24,8.6,71.0
+234,afdal,L,13,11.0,70.0
+235,yusmidar,P,14,8.1,72.8
+236,ilmi nuraisa,P,14,9.3,78.5
+237,elfatan raihan,L,25,7.0,68.1
+238,adi aska afkari,L,20,8.1,76.0
+239,muh.abian,L,20,9.6,97.2
+240,seli safitri,P,8,8.8,84.5
+241,siti humoera,P,6,8.9,97.5
+242,muh.alfaisar,L,21,6.8,83.0
+243,fanella syafia,P,23,7.8,66.6
+244,aisyah,P,11,6.5,87.2
+245,ainun s,P,12,6.3,101.2
+246,raka,L,10,9.7,92.3
+247,selly,P,12,10.9,87.2
+248,rahmi,P,14,7.5,89.0
+249,nurfadillah salsa,P,18,9.1,89.5
+250,latifa,P,6,9.6,86.0
+251,windya,P,12,9.8,86.0
+252,selam nur cahaya,P,14,8.3,83.6
+253,cahayani,P,11,8.3,85.0
+254,aisya pagala,P,19,8.8,84.0
+255,rian saputra,L,22,10.0,72.5
+256,elfiani rahayu,P,10,11.5,83.5
+257,aswin,L,15,9.5,80.0
+258,acika ,P,23,7.6,76.5
+259,reski yunanda,L,23,12.5,79.5
+260,adelia,P,8,7.5,61.5
+261,zahra,P,19,13.5,73.0
+262,rani,P,17,12.0,68.5
+263,rachel,L,11,8.8,104.5
+264,manda,L,23,11.1,95.5
+265,bintang,L,14,9.6,97.0
+266,andi mey,P,12,8.4,60.3
+267,romi,L,23,10.5,80.1
+268,adel,P,12,10.0,86.3
+269,ince,P,8,8.9,82.7
+270,indah,P,23,9.1,68.4
+271,lestari,P,10,8.3,74.1
+272,rangga,L,23,7.0,75.5
+273,syahril,L,21,12.1,66.9
+274,ardianto,L,11,8.9,69.3
+275,egit,L,11,6.7,69.3
+276,irfan,L,16,9.7,64.1
+277,bambang,L,15,8.0,79.2
+278,anto,L,22,9.2,88.7
+279,fajar aritomo,L,19,8.3,70.3
+280,faisal akwarum,L,7,8.9,71.7
+281,aksal,L,19,7.0,81.9
+282,sainal,L,11,7.9,78.3
+283,rahim,P,15,10.4,65.3
+284,ainul,P,18,8.1,75.7
+285,dito,L,8,9.5,82.5
+286,ilham,L,10,10.0,79.7
+287,reza,L,6,11.2,78.7
+288,rizal,L,9,9.0,81.7
+289,adi,L,23,10.6,68.5
+290,bayu,L,17,11.0,78.5
+291,najwa,P,19,7.5,75.7
+292,fadil,L,22,11.2,80.9
+293,fikram,L,20,11.3,71.1
+294,alwan,L,15,8.0,83.3
+295,alamsyah,L,17,10.1,67.1
+296,rinawati anjelika,P,8,9.9,84.7
+297,aswani,L,15,7.5,71.3
+298,fujianto,L,11,10.3,70.1
+299,putriani,P,20,8.7,80.4
+300,diska,L,8,7.3,81.3
+301,elssa,P,10,9.8,69.2
+302,melziani,P,21,9.8,78.6
+303,widya,P,9,10.4,67.9
+304,ana,P,23,10.5,82.6
+305,caca,P,11,9.0,69.5
+306,febrianto,L,9,7.7,78.1
+307,arumi,P,24,9.2,82.7
+308,andika,L,10,9.5,78.2
+309,jumarni,L,17,9.0,61.3
+310,fina,P,9,10.3,64.3
+311,mardi kasim,L,13,9.1,70.6
+312,madan,L,19,7.9,83.5
+313,nadiya,P,20,10.0,68.2
+314,nizam,L,9,7.6,75.6
+315,abdullah,L,22,7.1,73.7
+316,askari,L,11,6.5,79.5
+317,fazlan,L,14,8.8,81.3
+318,wili,L,14,12.8,70.4
+319,joy,L,20,8.6,67.3
+320,zico,L,10,12.0,65.7
+321,antani,P,10,10.3,69.5
+322,arka gunawan,L,19,10.2,69.5
+323,deniella,P,8,12.6,82.6
+324,kate,P,24,10.3,85.6
+325,karina ,P,23,7.1,83.5
+326,ningsih,P,19,9.7,76.6
+327,aco,L,17,9.6,65.3
+328,laila amelia,P,13,9.7,66.9
+329,haransion,L,23,9.0,68.5
+330,ataya,L,17,7.9,67.8
+331,azalle putri,P,19,10.0,67.4
+332,Hana Nur Azizah,P,7,8.5,78.3
+333,Aqila Shakuena ,P,7,11.2,71.4
+334,Altan Artanabil ,L,21,9.1,74.5
+335,Adrian Pradita ,L,18,7.5,65.4
+336,Yaqis Hagata,L,23,9.4,66.8
+337,Arsyila Makala,P,11,6.5,72.3
+338,Chayra Laura ,P,9,9.8,72.3
+339,Aiyra Zulaikha Utami,P,23,8.2,78.7
+340,Muhammad Abil ,L,21,9.1,81.9
+341,Aqila Misha Shafana,P,20,10.0,73.4
+342,Amindita Keisha ,P,14,9.4,79.3
+343,Fitrotun Ngaini ,L,10,8.0,77.3
+344,Aulia Farhana,P,9,9.5,67.5
+345,Herliana ,P,25,5.6,67.5
+346,Zahsyi Alesha ,P,7,11.7,73.2
+347,Rizky Andika ,L,17,9.3,81.5
+348,Arfan Nugroho ,L,6,9.8,72.5
+349,Maulana Afif ,L,9,10.2,72.6
+350,Mutamimatul ,L,20,8.5,72.1
+351,Izra Rizky Nugraha,L,18,8.5,64.1
+352,Kayla Zahra Zafina,P,8,8.3,79.2
+353,Bima Kurniawan,L,13,8.2,75.3
+354,Dyanova El Putri,P,18,8.2,78.1
+355,Muhammad Arfan ,L,14,8.0,96.8
+356,Raffasya zayyan ,L,10,9.2,87.2
+357,Ilham Fatra ,L,16,7.7,72.8
+358,Sayyid Abdillah,L,13,10.2,76.7
+359,Alshamira Hairina ,P,12,11.5,74.4
+360,Radika Arsyak ,L,11,9.5,73.7
+361,Rafka Muhammad ,L,21,9.0,79.4
+362,Azril Xavier Faeyza,L,6,7.0,76.3
+363,Firjatul Yumna,P,23,9.9,77.7
+364,Adnan Lutfi,L,10,10.3,82.2
+365,Irham Murdif,L,8,9.5,73.7
+366,Azzam khalif,P,8,8.6,75.2
+367,Ulfa Khairunnisa,P,18,7.3,75.5
+368,Hendri Irwansyah,L,7,11.4,82.2
+369,Alita Farhana,P,11,8.2,74.2
+370,Nabila rahmawati,P,23,10.3,72.2
+371,Anindya Putri,P,20,8.6,87.2
+372,danis,L,22,7.8,79.2
+373,anif syaifullah,P,12,10.2,83.2
+374,nizam kaka,L,10,9.4,81.2
+375,naila nilnalmuna,P,8,5.5,63.8
+376,mei wulandari,P,22,6.3,74.9
+377,giandra,L,15,7.2,70.2
+378,qiana alisya,P,15,12.0,80.7
+379,rafasya wisnu,L,13,7.4,69.8
+380,Muhammad Khairul ,L,10,6.5,75.5
+381,Fadilah Dwi Permata,P,10,7.4,67.8
+382,Anggi Davina Dianta,L,8,9.9,81.5
+383,Afifah Nurul,L,8,7.9,67.6
+384,Nilam Sukma,L,18,10.3,66.6
+385,Qolesya Permata ,P,14,6.7,72.5
+386,Masya Ayunindia,P,13,9.2,85.7
+387,Arum Nabila Ariska,P,9,8.5,65.1
+388,Nabila Nur ,P,11,10.3,82.2
+389,Butsainatul Hidayah,L,12,7.7,74.5
+390,Ahmad Farih,L,16,10.7,71.6
+391,Salwa Aulia Putri,P,18,7.7,80.2
+392,Kanzha Reina,P,16,9.5,72.3
+393,Keysha Nadira ,P,14,6.9,86.3
+394,santabella,P,45,8.4,82.7
+395,Danish Kaivandra ,L,23,6.6,68.4
+396,Alfiana Khanza,P,8,8.4,74.1
+397,Ibrahiim Alfatah,L,23,11.2,75.5
+398,Zaki Alfarizi,L,20,11.7,66.9
+399,Nadifa Aulia Kamilia,P,12,10.7,69.3
+400,Afreeda Queta,L,7,8.1,69.3
+401,Shafiya,P,11,8.4,64.1
+402,Uwais Alkhorni,L,22,6.8,79.2
+403,Nazifa Alfafunisa,P,20,10.0,88.7
+404,Ahmad Rifki Bahtiar,L,11,9.7,70.3
+405,Carissa Khansa ,P,11,10.4,71.7
+406,Arjuna Radef Al-Fath,L,21,6.9,81.9
+407,Areta Khanza,P,15,8.3,76.6
+408,Dwi Syahputra,P,12,8.3,65.3
+409,Agra Anindito ,L,6,7.9,66.9
+410,Dinda Jelita,P,7,8.4,68.5
+411,Haisya Adha,L,15,10.5,67.8
+412,Nabila,P,22,8.4,67.4
+413,kirai nina al arsyi,P,19,8.8,78.3
+414,ibnu faiq zulfikar,L,21,7.3,71.4
+415,nabila ainur rafa,P,19,7.7,74.5
+416,ragil fasha fotoh,L,9,9.0,65.4
+417,alexha airina putri,P,13,8.8,66.8
+418,abhizard alfiko,L,11,11.2,72.3
+419,dimas rafasya ,L,20,10.0,72.3
+420,adit,L,18,8.5,78.7
+421,Alvin Safi Ulla,L,9,13.1,81.9
+422,Azzam Khairil Anwar,L,12,9.1,73.4
+423,Alka Eca Shafira,P,22,9.7,79.3
+424,Salsabila Azzahra,P,6,8.2,77.3
+425,David riski maulana,L,15,8.2,67.5
+426,Feri Ardiansyah,L,22,9.2,67.5
+427,Darel Alif Alfarizki,L,7,9.7,73.2
+428,Nisa Salima,P,10,11.2,89.5
+429,Arfan Hendri ,L,7,10.4,86.0
+430,Muhammad Aftab,L,11,8.0,86.0
+431,Dwi Indri Ramadhani,P,17,8.5,83.6
+432,Ahtar Farzan ,L,13,9.9,85.0
+433,Mufida Rahma ,L,22,9.0,84.0
+434,Abizar Alfarghani,L,19,8.5,72.5
+435,Annasya Adzkia Putri,P,7,6.3,83.5
+436,Reyhan Triandriano,L,17,8.3,80.0
+437,Aqila Syafana,P,10,8.6,76.5
+438,Zahra Saesaria Putri,P,14,11.2,96.0
+439,Harun Ar-Rasyid,P,21,8.3,67.2
+440,Benny Fajri,L,14,8.4,58.5
+441,Azzam Rafiq ,L,17,10.2,103.0
+442,Farel Christian ,L,17,9.6,89.0
+443,Aulian Ahmad ,P,11,7.4,86.7
+444,Fayyaz Azzam Arafat,L,10,9.0,68.5
+445,Ahmad Rayi ,L,19,10.5,104.0
+446,Salma,P,19,9.0,56.00000000000001
+447,Sahar Nur Karomah,P,10,8.3,56.00000000000001
+448,Rasya Alfahri,L,23,12.0,68.0
+449,Fadli almubarok,L,22,11.0,77.0
+450,Febri Annisa Putri,L,22,7.8,87.0
+451,Aulian Alghozali,P,10,9.5,76.0
+452,Hafizah Mikaila,P,14,11.0,75.0
+453,Bagus Ainur ,L,10,7.6,65.0
+454,Aqila Nailatul Izza,P,17,8.7,65.0
+455,Naufal Hilmi Rafif,L,10,8.4,68.0
+456,Anindita ,P,12,10.0,76.0
+457,Tino Fitali ,L,19,8.5,89.0
+458,Naisya Fiadinis,P,16,8.4,78.1
+459,Ariny Mahabbatul ,P,12,10.1,96.8
+460,Salwa Karisa ,P,17,7.7,87.2
+461,Rayna Azzahra,P,15,7.9,72.8
+462,Jauherun Nehru ,P,14,7.9,76.7
+463,Jayasti Asyifa ,P,19,7.7,74.4
+464,Latifah Nur Azizah,P,23,6.4,73.7
+465,Fathul Huda,L,16,10.0,79.4
+466,Azzam Mubarok,L,17,8.3,76.3
+467,Arkan Farzyan ,L,22,9.3,77.7
+468,Hilal Zikri Alfatih,L,22,8.7,82.2
+469,ahmad rafqi,L,22,8.0,73.7
+470,rizkia khalisa,P,15,9.2,65.0
+471,nathan sawiji putra,L,14,12.2,59.0
+472,qonita dorifatus ,L,21,9.5,71.5
+473,fitri nur mulia,P,23,8.0,72.5
+474,fardan miftahaki,L,19,10.6,73.0
+475,evano risqi,L,30,12.1,77.0
+476,danish faturahman,L,23,9.5,52.5
+477,aditya maharim,L,24,8.0,54.0
+478,Rafi Aditya Saputra,L,10,9.5,55.00000000000001
+479,Alika Naila Putri,P,13,8.0,53.0
+480,Hilyatus Sholihah,L,15,10.3,62.0
+481,Muhammad Fadli ,L,12,8.7,77.0
+482,Naura Syakilla ,P,24,7.6,88.5
+483,Bagus Triyono,L,12,10.0,95.0
+484,Kevin Alvarizki  ,L,31,8.5,69.0
+485,Halinka Afifatul ,P,18,9.7,94.5
+486,Salma Olivia Zahrani,P,6,10.3,79.5
+487,Haisam Attar ,L,15,10.0,85.5
+488,Ghatan Shafiola  ,L,22,11.8,89.0
+489,Azrina  ,P,9,8.6,85.7
+490,Isna Naila Putri,P,33,10.4,60.5
+491,Rafasya Khiar ,L,22,8.5,71.0
+492,Adzka Naufal Abiyu,L,32,8.3,68.5
+493,Muhammad  ,L,32,7.8,67.8
+494,Arroyan Zavier ,L,23,9.8,67.4
+495,Moza Rafasya,L,23,11.0,78.3
+496,Amora Nauli ,P,13,8.8,71.4
+497,Arsenio  ,L,11,8.1,74.5
+498,Shaqueena Nur ,P,37,10.7,65.4
+499,Alenka Ikrima ,L,25,9.9,66.8
